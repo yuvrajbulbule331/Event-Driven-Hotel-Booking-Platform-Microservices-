@@ -1,0 +1,11 @@
+
+**/target/
+**/bin/
+**/.settings/
+**/.classpath
+**/.project
+*.log
+.env
+apache-jmeter-5.5/
+apache-jmeter-5.5.zip
+*.mp4
