@@ -200,11 +200,11 @@ Apache JMeter can be used for:
 
 **Yuvraj Prabhakar Bulbule**
 
-Computer Engineering Student | Java Backend Developer
+Computer Engineering Student , DYPIT, Pimpri- pune | Java Backend Developer
 
-GitHub: [Add your GitHub Profile]
+GitHub: [https://github.com/yuvrajbulbule331]
 
-LinkedIn: [Add your LinkedIn Profile]
+
 
 ---
 
